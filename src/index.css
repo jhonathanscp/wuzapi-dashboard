@@ -4,6 +4,10 @@
 @config "../tailwind.config.js";
 
 @layer base {
+  :root {
+    color-scheme: dark;
+  }
+  
   body {
     @apply bg-background text-foreground antialiased selection:bg-primary selection:text-primary-foreground min-h-screen relative overflow-x-hidden;
   }
